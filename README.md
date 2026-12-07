@@ -159,6 +159,7 @@ Everything in this README, rebuilt as a searchable site. It's the official home 
 * [MCP servers](https://publicapis.lol/mcp?utm_source=github&utm_medium=readme&utm_campaign=public-apis) for AI agents
 * [Free developer tools](https://publicapis.lol/tools?utm_source=github&utm_medium=readme&utm_campaign=public-apis): JSON formatter, JWT decoder, cURL converter and more
 * [Blog](https://publicapis.lol/blog?utm_source=github&utm_medium=readme&utm_campaign=public-apis): tutorials and roundups built on the APIs in this list
+* [SpecStream](https://specstream.ai/data) : Live web data engine offering cited web search, clean URL extraction, and 20.45M+ structured CSV datasets across 121 families and 28 languages via REST API and MCP.
 * Can't decide? [Get a random API](https://publicapis.lol/random?utm_source=github&utm_medium=readme&utm_campaign=public-apis) 🎲
 
 <strong>Get Involved</strong>
